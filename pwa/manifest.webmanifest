@@ -1,0 +1,52 @@
+{
+  "id": "./",
+  "name": "SHANVI HEADSHOT PANEL",
+  "short_name": "Shanvi Panel",
+  "description": "Offline manual aim training companion with Auto Aim Training toggle, practice exercises, drag-headshot tips, interactive drag pad, and sensitivity reference guide.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#06080E",
+  "theme_color": "#06080E",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "utilities", "education"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Practice Pad",
+      "short_name": "Practice",
+      "description": "Open the manual drag-headshot practice pad",
+      "url": "./#practice",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Sensitivity & HUD",
+      "short_name": "Setup",
+      "description": "Open sensitivity and fire-button reference guide",
+      "url": "./#setup",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

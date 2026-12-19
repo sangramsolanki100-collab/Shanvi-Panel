@@ -1,0 +1,257 @@
+<resources>
+    <string name="app_name">Shanvi Panel</string>
+
+    <!-- Brand & Hero -->
+    <string name="brand_title">SHANVI HEADSHOT PANEL</string>
+    <string name="brand_subtitle">Tactical Aim Coach &amp; Drag-Shot Deck</string>
+    <string name="badge_fair_play">MANUAL TRAINING</string>
+    <string name="badge_version">HUD v2.4</string>
+    <string name="cd_hero_banner">Neon tactical crosshair HUD banner</string>
+    <string name="cd_app_emblem">Shanvi Panel neon reticle emblem</string>
+
+    <!-- Navigation -->
+    <string name="nav_panel">Panel</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_setup">Setup</string>
+
+    <!-- Auto Aim Training Toggle -->
+    <string name="toggle_auto_aim_title">Auto Aim Training</string>
+    <string name="toggle_auto_aim_sub_on">Active — Exercises &amp; drag-headshot tips unlocked</string>
+    <string name="toggle_auto_aim_sub_off">Tap to reveal aiming drills &amp; drag-headshot tips</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="cd_auto_aim_toggle">Toggle Auto Aim Training mode</string>
+    <string name="btn_enable_training">TURN ON TRAINING</string>
+
+    <!-- Quick Utility Strip -->
+    <string name="quick_haptics">Haptics</string>
+    <string name="quick_ghost_guide">Drag Guide</string>
+    <string name="quick_open_pad">Drag Pad</string>
+    <string name="quick_launch">OPEN</string>
+
+    <!-- Standby State (when OFF) -->
+    <string name="standby_title">TRAINING MODULE STANDBY</string>
+    <string name="standby_body">Turn Auto Aim Training ON above to access structured aiming practice exercises, live drill timers, and drag-headshot coaching tips.</string>
+    <string name="standby_pill_exercises">6 Practice Exercises</string>
+    <string name="standby_pill_tips">6 Drag-Headshot Tips</string>
+    <string name="standby_pill_manual">100% Manual Skill</string>
+
+    <!-- Panel Active Sections -->
+    <string name="section_exercises">AIMING PRACTICE EXERCISES</string>
+    <string name="section_exercises_hint">Tap a drill to run its timer</string>
+    <string name="section_tips">DRAG-HEADSHOT TIPS</string>
+    <string name="section_tips_hint">Visual paths &amp; thumb control</string>
+    <string name="progress_drills_label">DRILLS DONE</string>
+    <string name="progress_time_label">ROUTINE</string>
+    <string name="progress_time_value">14 MIN</string>
+    <string name="progress_drills_format">%1$d / %2$d</string>
+    <string name="btn_open_practice_pad">OPEN DRAG PAD</string>
+    <string name="badge_done">DONE</string>
+    <string name="badge_start">START</string>
+    <string name="duration_seconds_format">%1$ds</string>
+    <string name="duration_min_format">%1$d min</string>
+    <string name="label_do">DO</string>
+    <string name="label_avoid">AVOID</string>
+
+    <!-- Difficulty -->
+    <string name="diff_beginner">BEGINNER</string>
+    <string name="diff_intermediate">INTERMEDIATE</string>
+    <string name="diff_pro">PRO</string>
+
+    <!-- Tip Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_drag_path">Drag Path</string>
+    <string name="cat_crosshair">Crosshair</string>
+    <string name="cat_timing">Timing</string>
+    <string name="cat_hud">HUD</string>
+
+    <!-- Exercise Detail Sheet -->
+    <string name="sheet_steps_title">DRILL STEPS</string>
+    <string name="sheet_timer_title">FOCUS TIMER</string>
+    <string name="sheet_weapon_range_format">%1$s · %2$s</string>
+    <string name="sheet_reps_format">Goal: %1$s</string>
+    <string name="btn_timer_start">START</string>
+    <string name="btn_timer_pause">PAUSE</string>
+    <string name="btn_timer_reset">RESET</string>
+    <string name="btn_mark_complete">MARK COMPLETE</string>
+    <string name="btn_completed">COMPLETED</string>
+    <string name="btn_try_on_pad">TRY ON PAD</string>
+    <string name="cd_close_sheet">Close drill details</string>
+    <string name="snackbar_drill_complete">Drill complete! Nice consistency.</string>
+    <string name="snackbar_training_on">Auto Aim Training enabled — drills unlocked.</string>
+    <string name="snackbar_training_off">Auto Aim Training switched off.</string>
+
+    <!-- Exercises (6) -->
+    <string name="ex_1_title">Straight Vertical Snap</string>
+    <string name="ex_1_weapon">Desert Eagle / AR</string>
+    <string name="ex_1_range">Mid Range</string>
+    <string name="ex_1_reps">20 clean upward drags</string>
+    <string name="ex_1_summary">Build a steady, straight-up thumb motion from chest height to head level without drifting left or right.</string>
+    <string name="ex_1_step_1">Rest your aiming dot slightly above the target\'s upper chest before firing.</string>
+    <string name="ex_1_step_2">Pull the fire button straight up at 90 degrees in one smooth motion — avoid jerky flicks.</string>
+    <string name="ex_1_step_3">Lift your thumb cleanly right after the shot so your reticle stays calm.</string>
+    <string name="ex_1_step_4">If shots fly above the head, shorten your swipe by about 15% and repeat.</string>
+
+    <string name="ex_2_title">Close-Range J-Rotation Drag</string>
+    <string name="ex_2_weapon">M1887 / MP40</string>
+    <string name="ex_2_range">Close Range</string>
+    <string name="ex_2_reps">15 left &amp; 15 right arcs</string>
+    <string name="ex_2_summary">Master the fast downward-dip and curved upward arc needed when enemies rush tight corners.</string>
+    <string name="ex_2_step_1">Position your crosshair just below and to the side of the moving opponent\'s shoulder.</string>
+    <string name="ex_2_step_2">Dip the fire button slightly down, then whip swiftly upward along a tight J-curve.</string>
+    <string name="ex_2_step_3">Match the curve direction to the side the enemy is strafing toward.</string>
+    <string name="ex_2_step_4">Switch sides after 15 reps so both inward and outward thumb arcs feel natural.</string>
+
+    <string name="ex_3_title">White-Dot Chest Lock</string>
+    <string name="ex_3_weapon">SMG / Rifle</string>
+    <string name="ex_3_range">Mid–Close</string>
+    <string name="ex_3_reps">2 min continuous pacing</string>
+    <string name="ex_3_summary">Practice holding neutral crosshair height while moving so you never start a duel aimed at the ground.</string>
+    <string name="ex_3_step_1">Keep the idle crosshair floating just above head-to-collar level while turning corners.</string>
+    <string name="ex_3_step_2">Keep your white dot slightly beside the silhouette so default friction does not stall the drag.</string>
+    <string name="ex_3_step_3">Step smoothly onto target, confirm the lock height, then perform a crisp short drag.</string>
+    <string name="ex_3_step_4">Reset to head height immediately after repositioning or sliding behind cover.</string>
+
+    <string name="ex_4_title">Strafe-Track &amp; Release</string>
+    <string name="ex_4_weapon">UMP / SCAR</string>
+    <string name="ex_4_range">Mid Range</string>
+    <string name="ex_4_reps">3 sets of 45 seconds</string>
+    <string name="ex_4_summary">Sync your manual left-right tracking with a diagonal upward pull against sidestepping targets.</string>
+    <string name="ex_4_step_1">Mirror the target\'s horizontal movement for half a second before pulling upward.</string>
+    <string name="ex_4_step_2">Pause the left joystick briefly the instant you fire to tighten spread.</string>
+    <string name="ex_4_step_3">Angle your upward drag slightly toward the target\'s running direction.</string>
+    <string name="ex_4_step_4">Fire short 3–5 round bursts instead of holding the trigger through heavy bloom.</string>
+
+    <string name="ex_5_title">One-Tap Quick Switch</string>
+    <string name="ex_5_weapon">Woodpecker / M1887</string>
+    <string name="ex_5_range">Mid–Close</string>
+    <string name="ex_5_reps">25 rhythmic cycles</string>
+    <string name="ex_5_summary">Train the clean Fire → Drag → Weapon Switch → Sprint rhythm for sharp single-shot discipline.</string>
+    <string name="ex_5_step_1">Place the crosshair at chest height and pause your movement right before pressing fire.</string>
+    <string name="ex_5_step_2">Execute one controlled upward drag (fast close, lighter at mid distance).</string>
+    <string name="ex_5_step_3">Tap quick weapon switch right as your thumb finishes the drag arc.</string>
+    <string name="ex_5_step_4">Tap sprint immediately to reposition and keep your hitbox unpredictable.</string>
+
+    <string name="ex_6_title">Long-Range Micro-Drag</string>
+    <string name="ex_6_weapon">AC80 / Marksman / AR</string>
+    <string name="ex_6_range">Long Range</string>
+    <string name="ex_6_reps">20 gentle micro-pulls</string>
+    <string name="ex_6_summary">Control tiny, feather-light upward drags at distance so shots land on the head instead of sailing overhead.</string>
+    <string name="ex_6_step_1">Stabilize your stance (crouch briefly if behind cover) to calm vertical recoil.</string>
+    <string name="ex_6_step_2">Drag upward only 20–30% of the distance you would use in close combat.</string>
+    <string name="ex_6_step_3">Wait a split second between taps so recoil fully returns to center.</string>
+    <string name="ex_6_step_4">Lower 2x/4x reference sensitivity slightly if your reticle overshoots the helmet.</string>
+
+    <!-- Drag-Headshot Tips (6) -->
+    <string name="tip_1_title">Match Drag Speed to Distance</string>
+    <string name="tip_1_body">Close-range fights need a brisk, longer upward swipe because the head sits high on screen. At long range, the head is tiny — use a slow, gentle micro-drag.</string>
+    <string name="tip_1_do">Swipe fast &amp; high up close; pull softly at long distance.</string>
+    <string name="tip_1_avoid">Using the same aggressive flick at every range.</string>
+
+    <string name="tip_2_title">Use J-Drag When Targets Are Close</string>
+    <string name="tip_2_body">Pulling straight up at point-blank range often gets stuck on the torso. A small dip downward into a smooth J-curve gives your thumb extra vertical runway.</string>
+    <string name="tip_2_do">Dip slightly down, then curve cleanly toward the enemy\'s head.</string>
+    <string name="tip_2_avoid">Starting your thumb jammed near the top edge of your screen.</string>
+
+    <string name="tip_3_title">Pre-Aim at Collar Height</string>
+    <string name="tip_3_body">The less distance your thumb has to travel, the more consistent your shots become. Keep your default reticle resting around chest-to-collar level while rotating.</string>
+    <string name="tip_3_do">Keep your white dot slightly above waist height around corners.</string>
+    <string name="tip_3_avoid">Staring at the ground while sprinting into open angles.</string>
+
+    <string name="tip_4_title">Anchor the Fire Button Low</string>
+    <string name="tip_4_body">Place the right fire button low enough to leave generous empty glass above it for dragging. A button size around 44%–52% balances quick thumb contact with drag room.</string>
+    <string name="tip_4_do">Keep 44%–52% size with clear vertical drag space above it.</string>
+    <string name="tip_4_avoid">Making the button oversized (70%+) or crowding the top bezel.</string>
+
+    <string name="tip_5_title">Reset Recoil Between Bursts</string>
+    <string name="tip_5_body">After 5–7 rapid shots, weapon spread blooms and bullets scatter off-center even with a perfect drag. Release fire briefly to snap accuracy back to pinpoint.</string>
+    <string name="tip_5_do">Fire controlled bursts, then release and re-drag on reset.</string>
+    <string name="tip_5_avoid">Holding the trigger down while chasing a dodging enemy.</string>
+
+    <string name="tip_6_title">Pause Joystick on the Shot</string>
+    <string name="tip_6_body">Stop moving your left thumb for a split second at the exact moment you press fire and drag. Standing steady tightens accuracy before you sprint away.</string>
+    <string name="tip_6_do">Stop → Shoot &amp; Drag → Switch &amp; Move in a crisp beat.</string>
+    <string name="tip_6_avoid">Spinning the movement stick rapidly while firing one-taps.</string>
+
+    <!-- Practice Pad Screen -->
+    <string name="practice_title">MANUAL DRAG PAD</string>
+    <string name="practice_subtitle">Practice thumb speed, angle &amp; head-zone reach</string>
+    <string name="mode_straight">Straight</string>
+    <string name="mode_j_drag">J-Drag</string>
+    <string name="mode_strafe">Strafe</string>
+    <string name="mode_flick">Flick</string>
+    <string name="stat_head_pct">HEAD %</string>
+    <string name="stat_hits">HITS</string>
+    <string name="stat_streak">STREAK</string>
+    <string name="stat_speed">SPEED</string>
+    <string name="stat_speed_unit">%1$d</string>
+    <string name="pad_anchor_hint">DRAG UP</string>
+    <string name="pad_manual_caption">100% manual touch tracking — your reticle only moves with your finger.</string>
+    <string name="pad_idle_prompt">Touch inside the range and drag upward to the magenta head ring</string>
+    <string name="pad_idle_jdrag">Dip slightly down, then curve up into the magenta head ring</string>
+    <string name="pad_result_headshot">HEADSHOT ZONE! · Clean drag (%1$d°)</string>
+    <string name="pad_result_headshot_j">CLEAN J-DRAG HEADSHOT! · Smooth arc</string>
+    <string name="pad_result_body">BODY HIT · Pull slightly higher to reach head</string>
+    <string name="pad_result_overshot">OVERSHOT · Ease your swipe speed slightly</string>
+    <string name="pad_result_short">TOO SHORT · Drag higher with a steadier sweep</string>
+    <string name="pad_result_drift">OFF CENTER (%1$d°) · Keep your drag path aligned</string>
+    <string name="pad_result_no_curve">TRY A J-CURVE · Dip slightly before sweeping up</string>
+    <string name="btn_reset_session">Reset</string>
+    <string name="cd_reset_session">Reset practice session stats</string>
+    <string name="cd_toggle_ghost">Toggle reference drag guide curve</string>
+    <string name="cd_practice_canvas">Interactive manual drag-headshot practice range</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">SENSITIVITY &amp; HUD</string>
+    <string name="setup_subtitle">Reference guide — apply manually in your game settings</string>
+    <string name="section_presets">DEVICE TIER PRESETS</string>
+    <string name="preset_low">2–4 GB</string>
+    <string name="preset_mid">6 GB</string>
+    <string name="preset_high">8+ GB</string>
+    <string name="preset_dpi">High DPI</string>
+    <string name="preset_low_note">Higher sensitivity helps lighter, crisp upward drags on smaller touch polling displays.</string>
+    <string name="preset_mid_note">Balanced control for smooth mid-range straight drags and close-range J-curves.</string>
+    <string name="preset_high_note">Refined speed for responsive high-refresh screens to prevent overshooting the head.</string>
+    <string name="preset_dpi_note">Tuned slightly softer when paired with elevated pointer speed for steady micro-drags.</string>
+    <string name="section_sliders">SENSITIVITY REFERENCE (0–200)</string>
+    <string name="sens_general">General</string>
+    <string name="sens_red_dot">Red Dot</string>
+    <string name="sens_2x">2x Scope</string>
+    <string name="sens_4x">4x Scope</string>
+    <string name="sens_sniper">Sniper Scope</string>
+    <string name="sens_free_look">Free Look</string>
+    <string name="btn_copy_setup">COPY SETUP</string>
+    <string name="btn_reset_preset">RESET</string>
+    <string name="snackbar_setup_copied">Sensitivity reference copied to clipboard.</string>
+    <string name="snackbar_preset_reset">Sliders restored to selected preset.</string>
+
+    <string name="section_hud_preview">FIRE BUTTON &amp; RETICLE PREVIEW</string>
+    <string name="hud_preview_note">Preview applies inside the in-app Practice Pad only. No overlay is drawn over other apps.</string>
+    <string name="fire_button_label">Fire Button Size</string>
+    <string name="fire_button_value_format">%1$d%%</string>
+    <string name="fire_button_sweet_spot">Recommended drag zone: 44%–52%</string>
+    <string name="crosshair_style_label">Practice Reticle Style</string>
+    <string name="style_dot">Dot</string>
+    <string name="style_classic">Classic</string>
+    <string name="style_tcross">T-Cross</string>
+    <string name="style_diamond">Diamond</string>
+    <string name="crosshair_color_label">Reticle Accent</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_lime">Lime</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_white">White</string>
+
+    <string name="section_preferences">PANEL PREFERENCES</string>
+    <string name="pref_haptics_title">Haptic Feedback</string>
+    <string name="pref_haptics_sub">Subtle pulse on toggles, drill finish, and pad hits</string>
+    <string name="pref_ghost_title">Ghost Drag Guide</string>
+    <string name="pref_ghost_sub">Show a static visual guide line inside the Practice Pad</string>
+    <string name="pref_training_title">Auto Aim Training</string>
+    <string name="pref_training_sub">Show aiming practice exercises &amp; drag-headshot tips</string>
+
+    <!-- Fair-Play Compliance -->
+    <string name="fair_play_title">FAIR-PLAY TRAINING COMPANION</string>
+    <string name="fair_play_body">Shanvi Headshot Panel is an offline, manual practice guide. It does not control Free Fire, move your crosshair automatically, draw overlays over other apps, or modify any game files.</string>
+    <string name="clipboard_label">Shanvi Sensitivity Setup</string>
+</resources>

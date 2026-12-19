@@ -1,0 +1,6 @@
+{
+  "name": "Shanvi Panel",
+  "description": "Neon gaming aim training companion with Auto Aim Training toggle, manual aiming practice exercises, drag-headshot tips, interactive drag pad, and sensitivity reference guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

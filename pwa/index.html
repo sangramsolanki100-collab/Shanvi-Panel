@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06080E">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="SHANVI HEADSHOT PANEL — Offline manual aim training companion with Auto Aim Training toggle, practice exercises, drag-headshot tips, interactive drag pad, and sensitivity reference guide.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Shanvi Panel">
+
+  <title>SHANVI HEADSHOT PANEL</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Orbitron:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="cyber-bg" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Navigation (bottom bar on mobile, side rail on tablets/desktop) -->
+    <nav class="app-nav" aria-label="Primary navigation">
+      <button type="button" class="nav-item active" data-route="panel" aria-current="page">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+        </svg>
+        <span>Panel</span>
+      </button>
+      <button type="button" class="nav-item" data-route="practice">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 11.24V7.5a2.5 2.5 0 0 1 5 0v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zm9.84 4.63l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6a1.5 1.5 0 0 0-3 0v10.74l-3.43-.72a1 1 0 0 0-.24-.03c-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/>
+        </svg>
+        <span>Practice</span>
+      </button>
+      <button type="button" class="nav-item" data-route="setup">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/>
+        </svg>
+        <span>Setup</span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <!-- PANEL VIEW -->
+      <section id="view-panel" class="view active" aria-labelledby="brand-heading">
+        <header class="hero-banner">
+          <img src="./assets/hero-hud.jpg" alt="Neon tactical crosshair HUD banner" class="hero-img" width="960" height="540">
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="hero-body">
+            <div class="hero-top-row">
+              <div class="hero-badges">
+                <span class="pill pill-lime">
+                  <span class="dot-live" aria-hidden="true"></span>
+                  MANUAL TRAINING
+                </span>
+                <span class="version-tag">HUD v2.4</span>
+              </div>
+              <button type="button" id="hero-install-btn" class="install-btn" aria-label="Install App on Android">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                </svg>
+                <span id="hero-install-label">Install App</span>
+              </button>
+              <span id="hero-installed-badge" class="pill pill-cyan hidden">INSTALLED</span>
+            </div>
+            <div class="hero-title-wrap">
+              <h1 id="brand-heading" class="brand-title">SHANVI HEADSHOT PANEL</h1>
+              <p class="brand-subtitle">Tactical Aim Coach &amp; Drag-Shot Deck</p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Auto Aim Training ON/OFF Toggle Button -->
+        <button
+          type="button"
+          id="auto-aim-toggle"
+          class="auto-aim-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-describedby="auto-aim-sub"
+        >
+          <span class="toggle-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/>
+            </svg>
+            <span class="pulse-dot"></span>
+          </span>
+          <span class="toggle-copy">
+            <span class="toggle-title">Auto Aim Training</span>
+            <span id="auto-aim-sub" class="toggle-sub">Tap to reveal aiming drills &amp; drag-headshot tips</span>
+          </span>
+          <span class="toggle-switch-col">
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+            <span id="auto-aim-status" class="switch-status">OFF</span>
+          </span>
+        </button>
+
+        <!-- Quick Utility Strip -->
+        <div class="quick-strip">
+          <button type="button" id="quick-haptics" class="quick-tile active" role="switch" aria-checked="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M0 15h2V9H0v6zm3 2h2V7H3v10zm19-8v6h2V9h-2zm-3 8h2V7h-2v10zM16.5 3h-9C6.67 3 6 3.67 6 4.5v15c0 .83.67 1.5 1.5 1.5h9c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM16 19H8V5h8v14z"/>
+            </svg>
+            <span class="quick-label">Haptics</span>
+            <span id="quick-haptics-status" class="quick-status">ON</span>
+          </button>
+          <button type="button" id="quick-ghost" class="quick-tile active" role="switch" aria-checked="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+            </svg>
+            <span class="quick-label">Drag Guide</span>
+            <span id="quick-ghost-status" class="quick-status">ON</span>
+          </button>
+          <button type="button" id="quick-open-pad" class="quick-tile tile-magenta">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 11.24V7.5a2.5 2.5 0 0 1 5 0v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zm9.84 4.63l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6a1.5 1.5 0 0 0-3 0v10.74l-3.43-.72a1 1 0 0 0-.24-.03c-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/>
+            </svg>
+            <span class="quick-label">Drag Pad</span>
+            <span class="quick-status">OPEN</span>
+          </button>
+        </div>
+
+        <!-- Standby Card (OFF) -->
+        <div id="training-standby" class="hud-card standby-card corner-ticks">
+          <div class="standby-emblem" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42A6.92 6.92 0 0 1 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-2.18 1-4.13 2.58-5.42L6.17 5.17A8.932 8.932 0 0 0 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9a8.932 8.932 0 0 0-3.17-6.83z"/>
+            </svg>
+          </div>
+          <h2 class="standby-title">TRAINING MODULE STANDBY</h2>
+          <p class="standby-body">Turn Auto Aim Training ON above to access structured aiming practice exercises, live drill timers, and drag-headshot coaching tips.</p>
+          <div class="standby-pills">
+            <span class="pill pill-cyan">6 Practice Exercises</span>
+            <span class="pill pill-magenta">6 Drag-Headshot Tips</span>
+            <span class="pill pill-lime">100% Manual Skill</span>
+          </div>
+          <button type="button" id="standby-enable-btn" class="btn-primary full-width">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z"/></svg>
+            TURN ON TRAINING
+          </button>
+        </div>
+
+        <!-- Active Training Content (ON) -->
+        <div id="training-active" class="training-active hidden">
+          <div class="hud-card progress-card">
+            <div class="progress-stats">
+              <div>
+                <div class="micro-label">DRILLS DONE</div>
+                <div id="drills-progress-val" class="metric-val text-lime">0 / 6</div>
+              </div>
+              <div>
+                <div class="micro-label">ROUTINE</div>
+                <div class="metric-val text-cyan">14 MIN</div>
+              </div>
+            </div>
+            <button type="button" id="progress-open-pad" class="btn-outline-magenta">OPEN DRAG PAD</button>
+          </div>
+
+          <div class="section-header">
+            <span class="accent-bar bar-cyan"></span>
+            <div>
+              <h2>AIMING PRACTICE EXERCISES</h2>
+              <p>Tap a drill to run its timer</p>
+            </div>
+          </div>
+          <div id="exercises-grid" class="card-grid"></div>
+
+          <div class="section-header">
+            <span class="accent-bar bar-magenta"></span>
+            <div>
+              <h2>DRAG-HEADSHOT TIPS</h2>
+              <p>Visual paths &amp; thumb control</p>
+            </div>
+          </div>
+          <div id="tip-filters" class="chip-row" role="tablist" aria-label="Filter drag-headshot tips"></div>
+          <div id="tips-grid" class="card-grid"></div>
+        </div>
+
+        <aside class="fair-play-banner" aria-label="Fair-play notice">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+          </svg>
+          <div>
+            <strong>FAIR-PLAY TRAINING COMPANION</strong>
+            <p>Shanvi Headshot Panel is an offline, manual practice guide. It does not control Free Fire, move your crosshair automatically, draw overlays over other apps, or modify any game files.</p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- PRACTICE PAD VIEW -->
+      <section id="view-practice" class="view" aria-labelledby="practice-heading">
+        <div class="view-top-row">
+          <div>
+            <h1 id="practice-heading" class="view-title">MANUAL DRAG PAD</h1>
+            <p class="view-subtitle">Practice thumb speed, angle &amp; head-zone reach</p>
+          </div>
+          <div class="icon-actions">
+            <button type="button" id="pad-ghost-btn" class="icon-btn active" aria-label="Toggle reference drag guide curve" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+              </svg>
+            </button>
+            <button type="button" id="pad-reset-btn" class="icon-btn" aria-label="Reset practice session stats">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="telemetry-row">
+          <div class="telemetry-chip chip-lime">
+            <span class="micro-label">HEAD %</span>
+            <span id="stat-head-pct" class="telemetry-val">0%</span>
+          </div>
+          <div class="telemetry-chip chip-cyan">
+            <span class="micro-label">HITS</span>
+            <span id="stat-hits" class="telemetry-val">0/0</span>
+          </div>
+          <div class="telemetry-chip chip-magenta">
+            <span class="micro-label">STREAK</span>
+            <span id="stat-streak" class="telemetry-val">0</span>
+          </div>
+          <div class="telemetry-chip chip-amber">
+            <span class="micro-label">SPEED</span>
+            <span id="stat-speed" class="telemetry-val">0</span>
+          </div>
+        </div>
+
+        <div id="practice-modes" class="chip-row" role="tablist" aria-label="Practice pad mode"></div>
+
+        <div id="pad-container" class="pad-container">
+          <canvas id="practice-canvas" aria-label="Interactive manual drag-headshot practice range"></canvas>
+          <div class="pad-anchor-wrap" aria-hidden="true">
+            <div id="pad-anchor-ring" class="pad-anchor-ring">
+              <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+            </div>
+            <span class="pad-anchor-label">DRAG UP</span>
+          </div>
+        </div>
+
+        <div id="pad-feedback" class="hud-card pad-feedback feedback-idle" role="status" aria-live="polite">
+          Touch inside the range and drag upward to the magenta head ring
+        </div>
+
+        <p class="manual-caption">100% manual touch tracking — your reticle only moves with your finger.</p>
+      </section>
+
+      <!-- SETUP VIEW -->
+      <section id="view-setup" class="view" aria-labelledby="setup-heading">
+        <div>
+          <h1 id="setup-heading" class="view-title">SENSITIVITY &amp; HUD</h1>
+          <p class="view-subtitle">Reference guide — apply manually in your game settings</p>
+        </div>
+
+        <!-- Install PWA Card -->
+        <div class="hud-card install-card">
+          <div class="install-card-row">
+            <img src="./icons/icon-192.png" alt="Shanvi Panel app icon" class="install-card-icon" width="48" height="48">
+            <div class="install-card-copy">
+              <h2 class="card-title">Install on Android</h2>
+              <p id="setup-install-desc" class="card-sub">Add Shanvi Panel to your home screen directly from your mobile browser — offline-ready, no USB or computer needed.</p>
+            </div>
+          </div>
+          <button type="button" id="setup-install-btn" class="btn-primary full-width">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            <span id="setup-install-label">Install App</span>
+          </button>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <span class="accent-bar bar-cyan"></span>
+            <h2>DEVICE TIER PRESETS</h2>
+          </div>
+          <div id="preset-chips" class="chip-row"></div>
+          <p id="preset-note" class="helper-text"></p>
+        </div>
+
+        <div class="hud-card card-pad">
+          <div class="section-header">
+            <span class="accent-bar bar-cyan"></span>
+            <h2>SENSITIVITY REFERENCE (0–200)</h2>
+          </div>
+          <div id="sensitivity-sliders" class="slider-stack"></div>
+          <div class="btn-row">
+            <button type="button" id="reset-preset-btn" class="btn-outline">RESET</button>
+            <button type="button" id="copy-setup-btn" class="btn-primary flex-grow">COPY SETUP</button>
+          </div>
+        </div>
+
+        <div class="hud-card card-pad">
+          <div class="section-header">
+            <span class="accent-bar bar-magenta"></span>
+            <div>
+              <h2>FIRE BUTTON &amp; RETICLE PREVIEW</h2>
+              <p>Applies inside the Practice Pad only. No overlay is drawn over other apps.</p>
+            </div>
+          </div>
+          <div class="hud-preview-box">
+            <div class="preview-slot">
+              <div id="preview-fire-ring" class="preview-fire-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+              </div>
+            </div>
+            <div class="preview-divider" aria-hidden="true"></div>
+            <div class="preview-slot">
+              <canvas id="preview-reticle-canvas" width="160" height="160" aria-label="Reticle preview"></canvas>
+            </div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <div>
+                <label for="fire-size-slider" class="slider-title">Fire Button Size</label>
+                <div class="sweet-spot">Recommended drag zone: 44%–52%</div>
+              </div>
+              <span id="fire-size-val" class="slider-num text-cyan">48%</span>
+            </div>
+            <input type="range" id="fire-size-slider" min="38" max="62" value="48" class="neon-slider slider-cyan">
+          </div>
+
+          <div class="sub-label">Practice Reticle Style</div>
+          <div id="reticle-style-chips" class="chip-row"></div>
+
+          <div class="sub-label">Reticle Accent</div>
+          <div id="reticle-color-row" class="swatch-row"></div>
+        </div>
+
+        <div class="hud-card card-pad">
+          <div class="section-header">
+            <span class="accent-bar bar-lime"></span>
+            <h2>PANEL PREFERENCES</h2>
+          </div>
+          <label class="pref-row">
+            <span>
+              <strong>Auto Aim Training</strong>
+              <small>Show aiming practice exercises &amp; drag-headshot tips</small>
+            </span>
+            <input type="checkbox" id="pref-training" class="native-switch switch-lime">
+          </label>
+          <label class="pref-row">
+            <span>
+              <strong>Haptic Feedback</strong>
+              <small>Subtle vibration on toggles, drill finish, and pad hits</small>
+            </span>
+            <input type="checkbox" id="pref-haptics" class="native-switch switch-cyan" checked>
+          </label>
+          <label class="pref-row">
+            <span>
+              <strong>Ghost Drag Guide</strong>
+              <small>Show a static visual guide line inside the Practice Pad</small>
+            </span>
+            <input type="checkbox" id="pref-ghost" class="native-switch switch-magenta" checked>
+          </label>
+        </div>
+
+        <aside class="fair-play-banner" aria-label="Fair-play notice">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+          </svg>
+          <div>
+            <strong>FAIR-PLAY TRAINING COMPANION</strong>
+            <p>Shanvi Headshot Panel is an offline, manual practice guide. It does not control Free Fire, move your crosshair automatically, draw overlays over other apps, or modify any game files.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <!-- Exercise Detail Bottom Sheet -->
+  <div id="sheet-backdrop" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet-panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <div>
+          <div id="sheet-meta" class="micro-label text-cyan"></div>
+          <h2 id="sheet-title" class="sheet-title"></h2>
+          <p id="sheet-reps" class="card-sub"></p>
+        </div>
+        <button type="button" id="sheet-close-btn" class="icon-btn" aria-label="Close drill details">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <p id="sheet-summary" class="sheet-summary"></p>
+
+      <div class="timer-box">
+        <div class="timer-ring-wrap">
+          <svg viewBox="0 0 100 100" class="timer-svg" aria-hidden="true">
+            <circle cx="50" cy="50" r="42" class="timer-track"></circle>
+            <circle cx="50" cy="50" r="42" id="timer-progress-ring" class="timer-progress"></circle>
+          </svg>
+          <span id="timer-readout" class="timer-readout">2:00</span>
+        </div>
+        <div class="timer-controls">
+          <div class="micro-label">FOCUS TIMER</div>
+          <div class="btn-row">
+            <button type="button" id="timer-toggle-btn" class="btn-primary flex-grow">START</button>
+            <button type="button" id="timer-reset-btn" class="icon-btn bordered" aria-label="Reset timer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="sheet-diagram" class="diagram-box diagram-md" aria-hidden="true"></div>
+      </div>
+
+      <div class="section-header">
+        <span class="accent-bar bar-magenta"></span>
+        <h3>DRILL STEPS</h3>
+      </div>
+      <ol id="sheet-steps" class="step-list"></ol>
+
+      <div class="btn-row sheet-footer">
+        <button type="button" id="sheet-try-pad" class="btn-outline-cyan flex-grow">TRY ON PAD</button>
+        <button type="button" id="sheet-complete-btn" class="btn-lime flex-grow">MARK COMPLETE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Browser Install Instructions Modal (when beforeinstallprompt is unavailable) -->
+  <div id="install-modal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+    <div class="modal-card hud-card">
+      <div class="sheet-header">
+        <h2 id="install-modal-title" class="card-title">Install From Browser</h2>
+        <button type="button" id="install-modal-close" class="icon-btn" aria-label="Close install instructions">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <p id="install-modal-text" class="sheet-summary"></p>
+      <ol id="install-modal-steps" class="step-list"></ol>
+      <button type="button" id="install-modal-ok" class="btn-primary full-width">GOT IT</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
